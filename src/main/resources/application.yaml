@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: SpringBootPrct
+  mongodb:
+    host: localhost
+    port: 27017
+    database: myDatabase
+server:
+  port: 8080
